@@ -1,7 +1,11 @@
-Data diary of data work on UF Fertilizer Files project
+Data diary of were the data came from and what was done to it before the code picks up.
 
-For Abbey Hasebroock:
+For Katie (UF student), who is taking a data-intensive look at injustices of where phosphorus sites in Florida are located:
+* 
 
 
-For Katie Delk:
+For Abbey (UF student), who is looking at trends over time in fertilizer use:
+* 
+
+
 
