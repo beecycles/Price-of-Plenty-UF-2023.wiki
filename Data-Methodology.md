@@ -6,7 +6,7 @@
 
 ***
 
-### _**For Katie Delk (UF student), who took a data-intensive look at injustices of where phosphorus sites in Florida are located and made a series of visualizations (story here: []):**_
+### _**From Katie Delk (UF student), who took a data-intensive look at injustices of where phosphorus sites in Florida are located and made a series of visualizations (story here: []):**_
 
 #  In the Shadow of Phosphate: A Data Story on Life near Industry in Florida
 
@@ -146,13 +146,36 @@ What strikes me the most about the results is that, among the three census tract
 
 ***
 
-## _**For Abbey Hasebroock (UF student), who looked at trends over time in fertilizer use (story here: []):**_
+## _**From Abigail Hasebroock (UF student), who looked at trends over time in fertilizer use (story here: []):**_
 
-* 
+### Where you found the data
+Florida Department of Agriculture and Consumer Services Fertilizer Licensing and Tonnage [Reporting](https://www.fdacs.gov/Agriculture-Industry/Fertilizer-Licensing-and-Tonnage-Reporting) 
+### How you modified it  *JOAN MEINERS CONDUCTED THIS BUT I AM RECORDING IT FOR THE PURPOSE OF THE ASSIGNMENT. SHE DID THIS PART.
+Each fiscal year came in its own spreadsheet. The tonnage sale year totals were put into an Excel spreadsheet for each year from 2017 to 2021 according to the fiscal year numbers. For this graph, the data was further simplified to just the number of licenses and total number of tonnage for each year. 
+### How it could be reproduced 
+I put the data in Excel and then transferred it to DataWrapper. I chose to make a line graph, and then followed these steps to achieve the above results
+Refine Tab:
+Horizontal axis
+Tick marks selected
+Vertical axis
+Linear grid lines selected
+Grid lines “show” selected
+Auto grid labels
+Left
+Customize lines
+Chose the base color according to the color palette defined by the story series and input the correct hex code 
+Labeling
+Right
+Selected “draw lines connecting labels to lines”
+Selected “show tooltips”
+Customize symbols
+Selected “line symbols”
+Circle shape on “every point”
+Size = 3.5, Opacity = 1
 
 ***
 
-## _**For Alan Halaly (UF student), who looked at the vulnerability of phosphorus mining sites to storms (story here: []):**_
+## _**From Alan Halaly (UF student), who looked at the vulnerability of phosphorus mining sites to storms (story here: []):**_
 
 * 
 
