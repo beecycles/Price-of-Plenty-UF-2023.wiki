@@ -1,8 +1,8 @@
 **Data methodology on where the data came from, what was done to it before the code picks up and how visualizations were completed for the following stories:**
 
-[Katie Delk link]
-[Abigail Hasebroock link]
-[Alan Halaly link]
+ * [Katie Delk link]
+ * [Abigail Hasebroock link]
+ * [Alan Halaly link]
 
 ***
 
