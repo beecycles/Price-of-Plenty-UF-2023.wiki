@@ -145,6 +145,7 @@ Embed code: <iframe title="Incomes Lower Near Phosphate" aria-label="Scatter Plo
 What strikes me the most about the results is that, among the three census tracts with the most phosphorus sites, the top two have higher poverty rates, but the third does not. All are in Polk County. Due to the highly disproportionate number of phosphorus sites in this County, the heavy burden of phosphorus mining for the whole country falls in this central part of the state regardless of other demographic descriptions. It’s an interesting area of Florida, with many more dynamics to explore through continued reporting as to the reasons behind the divide in poverty and race demographics and how phosphorus has helped shape destiny.
 
 ***
+***
 
 ## _**From Abigail Hasebroock (UF student), who looked at trends over time in fertilizer use (story here: []):**_
 
@@ -174,10 +175,12 @@ Circle shape on “every point”
 Size = 3.5, Opacity = 1
 
 ***
+***
 
 ## _**For the analyses included in the story by Alan Halaly (UF student), who looked at the vulnerability of phosphorus mining sites to storms (story here: []):**_
 
-### The analyses described below were completed by Joan Meiners toward to check conclusions for Katie Delk's story, but were used to add a small amount of investigative detail to Alan Halaly's story.
+### The analyses described below were completed by Joan Meiners primarily to check conclusions for Katie Delk's story, but were used to add a small amount of investigative detail to Alan Halaly's story.
 
 
+***
 ***
