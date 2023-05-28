@@ -1,8 +1,8 @@
 ## **Data methodology on where the data came from, what was done to it before the code picks up and how visualizations were completed for the following stories**
 
- * [Katie Delk link]
- * [Abigail Hasebroock link]
- * [Alan Halaly link]
+ * [Katie Delk story link]
+ * [Abigail Hasebroock story link]
+ * [Alan Halaly story link]
 
 ***
 
@@ -175,8 +175,9 @@ Size = 3.5, Opacity = 1
 
 ***
 
-## _**From Alan Halaly (UF student), who looked at the vulnerability of phosphorus mining sites to storms (story here: []):**_
+## _**For the analyses included in the story by Alan Halaly (UF student), who looked at the vulnerability of phosphorus mining sites to storms (story here: []):**_
 
-* 
+### The analyses described below were completed by Joan Meiners toward to check conclusions for Katie Delk's story, but were used to add a small amount of investigative detail to Alan Halaly's story.
+
 
 ***
