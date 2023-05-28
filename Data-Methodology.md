@@ -149,6 +149,7 @@ What strikes me the most about the results is that, among the three census tract
 ***
 
 ## _**From Abigail Hasebroock (UF student), who looked at trends over time in fertilizer use (story here: []):**_
+# Fertilizer Flatline
 
 ### Where you found the data
 Florida Department of Agriculture and Consumer Services Fertilizer Licensing and Tonnage [Reporting](https://www.fdacs.gov/Agriculture-Industry/Fertilizer-Licensing-and-Tonnage-Reporting) 
@@ -179,6 +180,7 @@ Size = 3.5, Opacity = 1
 ***
 
 ## _**For the analyses included in the story by Alan Halaly (UF student), who looked at the vulnerability of phosphorus mining sites to storms (story here: []):**_
+# When the Storm Hits
 
 ### The analyses described below were completed by Joan Meiners primarily to check conclusions for Katie Delk's story, but were used to add a small amount of investigative detail to Alan Halaly's story.
 
