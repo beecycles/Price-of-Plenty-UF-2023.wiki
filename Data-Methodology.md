@@ -193,7 +193,12 @@ _"Three central Florida ZIP codes located in the towns of Mulberry, Bartow and F
 3. Remove duplicates and year column, clean up some name spelling
 4. Find sociodemographic Census data for Florida to join with Katie's data to look at aspects of race and income
 5. Copy list of ZIP codes in Florida to use to confine Census data, with details on each ZIP code size, population and city/county names
-6. 
+6. Start code at file: PhosphorusPlants_katie.R
+7. Load data listed above and limit site list to Florida ZIP codes (Katie's original data included sites in other states as well)
+8. Tally facilities per ZIP code
+9. Clean and modify various datasets, for example by removing duplicate rows in income data, by adding a column in the census file for just the five digit zip code, from their ZCTA5, by changing a few columns to numeric type variables or by creating a column of income totals divided by 1000 (see code for full list of cleaning and modifying changes)
+10. Join all datasets so that eventually there is just one file with all of the above information
+11. 
 
 ***
 ***
