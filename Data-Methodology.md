@@ -188,7 +188,12 @@ This is the text in Alan Halay's story to which the following methodology applie
 _"Three central Florida ZIP codes located in the towns of Mulberry, Bartow and Fort Meade carry most of the burden of phosphate mining for the nation, with the highest U.S. concentration of plants, mines and stacks, according to a WUFT News analysis of phosphorous sites including mines, plants and phosphogypsum stacks. Out of 74 total sites in more than 800 Florida ZIP codes, these three locations host 19, 15 and 11 sites each, respectively, compared to a statewide average of less than one site per 10 ZIP codes."_
 
 ### Steps:
-1. 
+1. Phosphorus plant/mine/stack data compiled by Katie Delk (see detailed methodology above)
+2. Reformat column titles, remove extra header rows, save as csv
+3. Remove duplicates and year column, clean up some name spelling
+4. Find sociodemographic Census data for Florida to join with Katie's data to look at aspects of race and income
+5. Copy list of ZIP codes in Florida to use to confine Census data, with details on each ZIP code size, population and city/county names
+6. 
 
 ***
 ***
