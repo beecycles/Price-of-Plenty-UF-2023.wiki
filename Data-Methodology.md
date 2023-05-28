@@ -5,6 +5,7 @@
  * [Alan Halaly story link]
 
 ***
+***
 
 ### _**From Katie Delk (UF student), who took a data-intensive look at injustices of where phosphorus sites in Florida are located and made a series of visualizations (story here: []):**_
 
