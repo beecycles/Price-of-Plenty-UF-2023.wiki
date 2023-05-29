@@ -198,7 +198,8 @@ _"Three central Florida ZIP codes located in the towns of Mulberry, Bartow and F
 8. Tally facilities per ZIP code
 9. Clean and modify various datasets, for example by removing duplicate rows in income data, by adding a column in the census file for just the five digit zip code, from their ZCTA5, by changing a few columns to numeric type variables or by creating a column of income totals divided by 1000 (see code for full list of cleaning and modifying changes)
 10. Join all datasets so that eventually there is just one file with all of the above information
-11. 
+11. Sort list to show ZIP codes with the most phosphorus sites and their population, location, demographics, income, etc. Export this file for use in Alan's story
+12. Build mixed effects models to analyze significance of race and income in site abundance for Katie's story
 
 ***
 ***
