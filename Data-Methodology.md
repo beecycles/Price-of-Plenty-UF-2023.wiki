@@ -2,7 +2,7 @@
 
  * [Katie Delk story link]
  * [Abigail Hasebroock story link]
- * [Alan Halaly story link]
+ * When the Storm Hits, by Alan Halaly(https://projects.wuft.org/priceofplenty/justice/when-the-storm-hits/)
 
 ***
 ***
