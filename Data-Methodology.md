@@ -1,7 +1,7 @@
 ## **Data methodology on where the data came from, what was done to it before the code picks up and how visualizations were completed for the following stories**
 
  * [In the Shadow of Phosphate: A Data Story on Life Near Industry in Florida, by Katie Delk](https://projects.wuft.org/priceofplenty/justice/in-the-shadow-of-phosphate-a-data-story-on-life-near-industry-in-florida/)
- * [Abigail Hasebroock story link]
+ * [Fertlizer Flatline?, by Abigail Hasebroock](https://projects.wuft.org/priceofplenty/futures/fertilizer-flatline/)
  * [When the Storm Hits, by Alan Halaly](https://projects.wuft.org/priceofplenty/justice/when-the-storm-hits/)
 
 ***
