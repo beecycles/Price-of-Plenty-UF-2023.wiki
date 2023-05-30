@@ -7,7 +7,7 @@
 ***
 ***
 
-### _**From Katie Delk (UF student), who took a data-intensive look at injustices of where phosphorus sites in Florida are located and made a series of visualizations (story here: (https://projects.wuft.org/priceofplenty/justice/in-the-shadow-of-phosphate-a-data-story-on-life-near-industry-in-florida/)):**_
+### _**From Katie Delk (UF student), who took a data-intensive look at injustices of where phosphorus sites in Florida are located and made a series of visualizations (story here: https://projects.wuft.org/priceofplenty/justice/in-the-shadow-of-phosphate-a-data-story-on-life-near-industry-in-florida/):**_
 
 #  In the Shadow of Phosphate: A Data Story on Life near Industry in Florida
 
@@ -148,7 +148,7 @@ What strikes me the most about the results is that, among the three census tract
 ***
 ***
 
-## _**From Abigail Hasebroock (UF student), who looked at trends over time in fertilizer use (story here: (https://projects.wuft.org/priceofplenty/futures/fertilizer-flatline/)):**_
+## _**From Abigail Hasebroock (UF student), who looked at trends over time in fertilizer use (story here: https://projects.wuft.org/priceofplenty/futures/fertilizer-flatline/):**_
 # Fertilizer Flatline
 
 ### Where you found the data
@@ -179,7 +179,7 @@ Size = 3.5, Opacity = 1
 ***
 ***
 
-## _**For the analyses included in the story by Alan Halaly (UF student), who looked at the vulnerability of phosphorus mining sites to storms (story here: (https://projects.wuft.org/priceofplenty/justice/when-the-storm-hits/)):**_
+## _**For the analyses included in the story by Alan Halaly (UF student), who looked at the vulnerability of phosphorus mining sites to storms (story here: https://projects.wuft.org/priceofplenty/justice/when-the-storm-hits/):**_
 # When the Storm Hits
 
 ### The analyses described below were completed by Joan Meiners primarily to check conclusions for Katie Delk's story, but were used to add a small amount of investigative detail to Alan Halaly's story.
