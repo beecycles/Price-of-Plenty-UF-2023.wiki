@@ -43,18 +43,10 @@ Using the count tool analysis in QGIS, I calculated how many sites are in each c
 I exported an Excel sheet with the count tool and calculated which sites are in areas with greater than the statewide poverty average. Finally, with a pivot table, I found that a majority, 88% gypsum stacks are located in ZIP codes exceeding the statewide poverty average.
 
 
-### Map 1: The red census tracts depict those that contain gypstacks and have higher poverty rates than the state average, 9.36%.
-
-
-### Map 2: The red ZIP codes depict those that contain gypstacks and have higher poverty rates than the state average, 9.36%.
-
-
 ## Race analysis
 
 I repeated the same process with race, looking at percentages of the population that identify in U.S. Census Bureau data as white versus non-white, again collecting the data from [Census Reporter](https://censusreporter.org/data/table/?table=B02001&geo_ids=04000US12,860%7C04000US12&primary_geo_id=04000US12). I downloaded Table B02001: Race for census tract and ZIP code, for 5-year analysis. 64% of gypsum stacks have a greater non-white population percentage than the state average.
 
-
-### Map 3: The red ZIP codes depict those that contain gypstacks and have higher non-white population percentages than the state average, 32.3%.
 
 ## Visualizations
 
